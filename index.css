@@ -1,0 +1,257 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .newspaper-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        /* Header стили */
+        header {
+            background: linear-gradient(to right, #2c3e50, #4a6491);
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .school-name {
+            font-size: 18px;
+            font-weight: bold;
+            text-align: left;
+            flex: 1;
+        }
+        
+        .paper-title {
+            font-size: 32px;
+            font-weight: bold;
+            text-align: center;
+            flex: 2;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            flex: 1;
+            justify-content: flex-end;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 8px 12px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+        
+        /* Main стили */
+        main {
+            padding: 30px;
+        }
+        
+        .article-block {
+            border-radius: 70px;
+            padding: 30px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            min-height: 320px;
+        }
+        
+        .block-1 {
+            background-color: #e8f4f8;
+        }
+        
+        .block-2 {
+            background-color: #f8f0e8;
+            flex-direction: row-reverse;
+        }
+        
+        .block-3 {
+            background-color: #f0f8e8;
+        }
+        
+        .article-img {
+            flex: 1;
+            max-width: 40%;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            display: flex;
+        }
+        
+        .article-img img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s;
+        }
+        
+        .article-img img:hover {
+            transform: scale(1.05);
+        }
+        
+        .article-text {
+            flex: 1;
+            padding: 20px;
+            max-width: 60%;
+        }
+        
+        .block-1 .article-text {
+            margin-left: 20px;
+        }
+        
+        .block-2 .article-text {
+            margin-right: 20px;
+            text-align: right;
+        }
+        
+        .block-3 .article-text {
+            margin-left: 20px;
+        }
+        
+        .article-title {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+        
+        .article-content {
+            font-size: 16px;
+            text-align: justify;
+        }
+        
+        /* Footer стили */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .footer-date {
+            font-size: 18px;
+            flex: 1;
+            text-align: left;
+        }
+        
+        .footer-center {
+            flex: 2;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        
+        .school-links {
+            flex: 1;
+            text-align: right;
+        }
+        
+        .school-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 8px 12px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        
+        .school-links a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 900px) {
+            .article-block {
+                flex-direction: column;
+                border-radius: 50px;
+            }
+            
+            .article-img, .article-text {
+                max-width: 100%;
+                margin: 0 !important;
+            }
+            
+            .article-img {
+                margin-bottom: 20px !important;
+            }
+            
+            .block-2 .article-text {
+                text-align: left;
+            }
+            
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .school-name, .paper-title, .nav-links {
+                text-align: center;
+                width: 100%;
+            }
+            
+            .nav-links {
+                justify-content: center;
+            }
+            
+            footer {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .footer-date, .footer-center, .school-links {
+                text-align: center;
+                width: 100%;
+            }
+        }
+        
+        @media (max-width: 600px) {
+            .article-block {
+                border-radius: 30px;
+                padding: 20px;
+            }
+            
+            .paper-title {
+                font-size: 24px;
+            }
+            
+            .article-title {
+                font-size: 20px;
+            }
+            
+            .nav-links {
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+        }
+        
